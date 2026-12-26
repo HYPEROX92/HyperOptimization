@@ -1,0 +1,12 @@
+name: TurboCore
+version: 1.0.0
+main: me.turbocore.TurboCore
+api-version: '26.4'
+commands:
+  turbo:
+    description: TurboCore status and reload
+    usage: /turbo [status|reload]
+    permission: turbocore.admin
+permissions:
+  turbocore.admin:
+    default: op

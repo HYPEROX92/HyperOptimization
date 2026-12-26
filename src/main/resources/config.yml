@@ -1,0 +1,12 @@
+check-seconds: 10
+# MSPT = milliseconds per tick. Above 50 means the server is lagging.
+lag-mspt: 45
+healthy-mspt: 30
+healthy-checks-before-recover: 6
+# Level 0 is your normal server settings. Higher levels apply when lagging.
+levels:
+  1: { view: 8, simulation: 6, mob-multiplier: 0.75 }
+  2: { view: 6, simulation: 4, mob-multiplier: 0.5 }
+  3: { view: 4, simulation: 3, mob-multiplier: 0.3 }
+# Stops NATURAL spawns once a chunk holds this many mobs. 0 = off.
+max-mobs-per-chunk: 20
